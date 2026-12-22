@@ -32,8 +32,8 @@ Python, LangChain, ChromaDB, Hugging Face embeddings, OpenAI (`gpt-4o-mini`), Fa
 
 ## Setup
 ```bash
-git clone https://github.com/YOUR-USERNAME/employee-productivity-rag.git
-cd employee-productivity-rag
+git clone https://github.com/hina-shykh/RAG-.git
+cd RAG-
 pip install -r requirements.txt
 ```
 
