@@ -1,0 +1,35 @@
+
+# LangChain core
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# ChromaDB vector database
+chromadb
+langchain-chroma
+
+# LLM integration
+langchain-openai
+
+# Hugging Face integration
+langchain-huggingface
+transformers
+sentence-transformers
+
+# Environment variables
+python-dotenv
+
+# Document loaders
+pypdf
+docx2txt
+unstructured
+
+# Utilities
+numpy
+tiktoken
+
+fastapi
+uvicorn
+streamlit
+requests
